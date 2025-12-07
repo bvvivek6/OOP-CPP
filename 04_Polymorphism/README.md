@@ -1,6 +1,7 @@
 # Polymorphism
 
 ## 1. What is Polymorphism?
+
 Polymorphism means "many forms". It allows a function or an object to behave differently in different contexts.
 
 **Interview Answer**: "Polymorphism allows us to perform a single action in different ways. In C++, it is mainly divided into Compile-time and Run-time polymorphism."
@@ -8,11 +9,14 @@ Polymorphism means "many forms". It allows a function or an object to behave dif
 ## 2. Types of Polymorphism
 
 ### A. Compile-time Polymorphism (Static Binding)
+
 The function to be invoked is determined at compile time.
+
 1.  **Function Overloading**: Multiple functions with the same name but different parameters (type or number).
 2.  **Operator Overloading**: Giving special meaning to existing operators (like `+`, `-`) for user-defined types.
 
 ### Example: Function Overloading
+
 ```cpp
 #include <iostream>
 
@@ -33,6 +37,7 @@ int main() {
 ```
 
 ### Example: Operator Overloading
+
 ```cpp
 #include <iostream>
 
@@ -65,16 +70,21 @@ int main() {
 ```
 
 ### B. Run-time Polymorphism (Dynamic Binding)
+
 The function to be invoked is determined at run time.
+
 1.  **Function Overriding**: A derived class provides a specific implementation for a function already defined in its base class.
 2.  **Virtual Functions**: Used to achieve run-time polymorphism.
 
 ## 3. Virtual Functions
+
 A `virtual` function is a member function in the base class that you expect to override in derived classes.
-*   When a pointer of a base class points to an object of the derived class, calling a virtual function executes the derived class's version.
-*   Without `virtual`, the base class version is called (static binding).
+
+- When a pointer of a base class points to an object of the derived class, calling a virtual function executes the derived class's version.
+- Without `virtual`, the base class version is called (static binding).
 
 ### Example: Virtual Functions
+
 ```cpp
 #include <iostream>
 
@@ -102,7 +112,8 @@ int main() {
 ```
 
 ## 4. How Virtual Functions Work (V-Table and V-Ptr)
+
 **This is a very common interview question.**
 
-*   **V-Table (Virtual Table)**: A static table created by the compiler for every class that has virtual functions. It contains function pointers to the virtual functions of that class.
-*   **V-Ptr (Virtual Pointer)**: A hidden pointer added by the compiler to every object of a class with virtual functions. It points to the V-Table of that class.
+- **V-Table (Virtual Table)**: A static table created by the compiler for every class that has virtual functions. It contains function pointers to the virtual functions of that class.
+- **V-Ptr (Virtual Pointer)**: A hidden pointer added by the compiler to every object of a class with virtual functions. It points to the V-Table of that class.

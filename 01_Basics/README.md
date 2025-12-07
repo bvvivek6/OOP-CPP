@@ -1,15 +1,18 @@
 # Basics of Object-Oriented Programming
 
 ## 1. What is Object-Oriented Programming (OOP)?
+
 OOP is a programming paradigm based on the concept of "objects", which can contain data (attributes) and code (methods). It aims to implement real-world entities like inheritance, hiding, polymorphism, etc., in programming.
 
 ## 2. Class vs. Object
-*   **Class**: A user-defined data type that acts as a blueprint for creating objects. It defines the properties and behaviors. It does not occupy memory until an object is instantiated.
-*   **Object**: An instance of a class. It is a real-world entity that occupies memory.
+
+- **Class**: A user-defined data type that acts as a blueprint for creating objects. It defines the properties and behaviors. It does not occupy memory until an object is instantiated.
+- **Object**: An instance of a class. It is a real-world entity that occupies memory.
 
 **Interview Answer**: "A class is a logical template, while an object is a physical instance of that template."
 
 ### Example: Class and Object
+
 ```cpp
 #include <iostream>
 #include <string>
@@ -45,15 +48,18 @@ int main() {
 ```
 
 ## 3. Constructors
+
 A constructor is a special member function initialized automatically when an object is created.
-*   **Name**: Same as the class name.
-*   **Return Type**: None (not even void).
-*   **Types**:
-    1.  **Default Constructor**: Takes no arguments.
-    2.  **Parameterized Constructor**: Takes arguments to initialize the object with specific values.
-    3.  **Copy Constructor**: Creates a new object as a copy of an existing object. `ClassName(const ClassName &obj)`.
+
+- **Name**: Same as the class name.
+- **Return Type**: None (not even void).
+- **Types**:
+  1.  **Default Constructor**: Takes no arguments.
+  2.  **Parameterized Constructor**: Takes arguments to initialize the object with specific values.
+  3.  **Copy Constructor**: Creates a new object as a copy of an existing object. `ClassName(const ClassName &obj)`.
 
 ### Example: Constructors
+
 ```cpp
 #include <iostream>
 #include <string>
@@ -99,12 +105,15 @@ int main() {
 ```
 
 ## 4. Destructors
+
 A destructor is a special member function called automatically when an object goes out of scope or is explicitly deleted.
-*   **Name**: Same as class name preceded by `~`.
-*   **Purpose**: To release resources (memory, file handles) allocated to the object.
-*   **Note**: There can be only one destructor per class.
+
+- **Name**: Same as class name preceded by `~`.
+- **Purpose**: To release resources (memory, file handles) allocated to the object.
+- **Note**: There can be only one destructor per class.
 
 ### Example: Destructors
+
 ```cpp
 #include <iostream>
 
@@ -133,5 +142,7 @@ int main() {
 ```
 
 ## 5. The `this` Pointer
+
 `this` is a constant pointer that holds the memory address of the current object. It is passed as a hidden argument to all non-static member functions.
-*   **Usage**: To distinguish between local variables and member variables when names collide.
+
+- **Usage**: To distinguish between local variables and member variables when names collide.

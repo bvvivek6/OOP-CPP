@@ -1,11 +1,13 @@
 # Advanced C++ OOP Concepts
 
 ## 1. Friend Functions and Classes
-*   **Friend Function**: A function that is not a member of a class but has access to its private and protected members.
-*   **Friend Class**: A class where all member functions are friends of another class.
-*   **Use Case**: Operator overloading, or when two distinct classes need to work closely together.
+
+- **Friend Function**: A function that is not a member of a class but has access to its private and protected members.
+- **Friend Class**: A class where all member functions are friends of another class.
+- **Use Case**: Operator overloading, or when two distinct classes need to work closely together.
 
 ### Example: Friend Function
+
 ```cpp
 #include <iostream>
 
@@ -30,10 +32,12 @@ int main() {
 ```
 
 ## 2. Static Members
-*   **Static Variable**: Shared by all objects of the class. Memory is allocated only once.
-*   **Static Function**: Can be called without an object (`Class::method()`). Can only access static data members.
+
+- **Static Variable**: Shared by all objects of the class. Memory is allocated only once.
+- **Static Function**: Can be called without an object (`Class::method()`). Can only access static data members.
 
 ### Example: Static Members
+
 ```cpp
 #include <iostream>
 
@@ -54,9 +58,11 @@ int main() {
 ```
 
 ## 3. Templates (Generics)
+
 Templates allow writing generic programs. You can create a single function or class to work with different data types.
 
 ### Example: Templates
+
 ```cpp
 #include <iostream>
 
@@ -83,12 +89,15 @@ int main() {
 ```
 
 ## 4. Smart Pointers (RAII)
+
 Smart pointers automatically manage memory, preventing memory leaks. They are part of the `<memory>` header.
+
 1.  **`std::unique_ptr`**: Owns the object exclusively. Cannot be copied, only moved.
 2.  **`std::shared_ptr`**: Shared ownership. Uses reference counting.
 3.  **`std::weak_ptr`**: A non-owning reference to an object managed by `shared_ptr`.
 
 ### Example: Smart Pointers
+
 ```cpp
 #include <iostream>
 #include <memory>
@@ -120,10 +129,13 @@ int main() {
 ```
 
 ## 5. Move Semantics (C++11)
+
 Move semantics allow resources (like dynamic memory) to be "moved" from one object to another instead of copying. This improves performance significantly.
-*   **Move Constructor**: `ClassName(ClassName&& other)`. It takes an R-value reference (`&&`) and "steals" the resources.
+
+- **Move Constructor**: `ClassName(ClassName&& other)`. It takes an R-value reference (`&&`) and "steals" the resources.
 
 ### Example: Move Semantics
+
 ```cpp
 #include <iostream>
 #include <string>
